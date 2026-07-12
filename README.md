@@ -22,11 +22,7 @@ npm run build && npm start   # production
 
 ## RAG Assistant
 
-The assistant is a full retrieval pipeline (`src/lib/rag.ts`): markdown files in `content/knowledge/` are split into heading/bullet chunks and ranked with BM25 per question; the top chunks become the LLM's only context, and cited section headings are returned as sources. Add more `.md` files to `content/knowledge/` to grow the knowledge base — no code changes needed.
-
-## AI Assistant setup
-
-Set `ANTHROPIC_API_KEY` in `.env.local` to enable full LLM answers (knowledge base: `content/knowledge/profile.md`). Without a key it automatically falls back to a built-in FAQ mode. Optional: `ASSISTANT_MODEL` to override the model.
+The assistant is a full retrieval pipeline (`src/lib/rag.ts`): markdown files in `content/knowledge/` are split into heading/bullet chunks and ranked with BM25 per question; the top chunks become the LLM's only context, and cited section headings are returned as sources. Add more `.md` files to `content/knowledge/` to grow the knowledge base — no code changes needed\.
 
 ## TODO (your input)
 
