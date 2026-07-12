@@ -1,0 +1,26 @@
+[
+  {
+    "type": "Volunteering",
+    "title": "Volunteer — Chennai Data Circle (CDC)",
+    "period": "Jan 2025 – Present",
+    "description": "Contributing to a 600+ member AI & Data Analytics community: events, mentoring, and knowledge sharing."
+  },
+  {
+    "type": "Event",
+    "title": "Volunteer — TechX AI & Cloud Conference 2025 (GUVI)",
+    "period": "2025",
+    "description": "Supported event operations and attendee experience at a major AI & Cloud conference."
+  },
+  {
+    "type": "Writing",
+    "title": "Data Storyteller & Writer — Medium & LinkedIn",
+    "period": "Jul 2025 – Present",
+    "description": "Publishing data case studies and career content: Power BI, SQL, and analytics career development."
+  },
+  {
+    "type": "Teaching",
+    "title": "Analytics Trainer & Mentor",
+    "period": "Sep 2025 – Present",
+    "description": "Training industry cohorts in end-to-end analytics workflows with real-world case studies."
+  }
+]

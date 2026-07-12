@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "sql",
+    "name": "SQL",
+    "category": "Data & Programming",
+    "proficiency": 92,
+    "years": 3,
+    "tools": ["MySQL", "Joins", "CTEs", "Window Functions", "Stored Procedures"],
+    "projects": ["consumer-goods-adhoc", "business-insights-360"],
+    "certifications": ["SQL Beginner to Advanced for Data Professionals — Codebasics"],
+    "applications": "Data integration from 5 disparate sources, ad-hoc business analysis, ETL pipelines."
+  },
+  {
+    "slug": "power-bi",
+    "name": "Power BI",
+    "category": "BI & Analytics",
+    "proficiency": 90,
+    "years": 2,
+    "tools": ["DAX", "Power Query", "Power BI Service", "DAX Studio"],
+    "projects": ["business-insights-360"],
+    "certifications": ["Power BI Data Analytics 2.0 — Codebasics"],
+    "applications": "Executive dashboards for sales, finance, and HR KPIs with optimized data models."
+  },
+  {
+    "slug": "python",
+    "name": "Python",
+    "category": "Data & Programming",
+    "proficiency": 85,
+    "years": 3,
+    "tools": ["Pandas", "NumPy", "Scikit-learn", "Matplotlib", "Seaborn"],
+    "projects": ["mlverse"],
+    "certifications": [],
+    "applications": "Data cleaning at scale, EDA, ML modelling, automation scripts."
+  },
+  {
+    "slug": "excel",
+    "name": "Excel",
+    "category": "BI & Analytics",
+    "proficiency": 93,
+    "years": 3,
+    "tools": ["Power Pivot", "Pivot Tables", "VLOOKUP", "XLOOKUP", "Power Query"],
+    "projects": ["sales-finance-excel"],
+    "certifications": ["Excel: Mother of Business Intelligence — Codebasics"],
+    "applications": "P&L modelling, financial reporting, quick-turnaround business analysis."
+  },
+  {
+    "slug": "machine-learning",
+    "name": "Machine Learning",
+    "category": "Data & Programming",
+    "proficiency": 78,
+    "years": 2,
+    "tools": ["Scikit-learn", "Classification", "Regression", "Model Evaluation"],
+    "projects": ["mlverse", "research-x-ai"],
+    "certifications": [],
+    "applications": "Predictive models for student performance, house prices, and tumour classification (95% accuracy)."
+  },
+  {
+    "slug": "data-visualization",
+    "name": "Data Visualization",
+    "category": "BI & Analytics",
+    "proficiency": 88,
+    "years": 3,
+    "tools": ["Power BI", "Matplotlib", "Seaborn", "Storytelling"],
+    "projects": ["business-insights-360", "sales-finance-excel"],
+    "certifications": [],
+    "applications": "Turning analysis into narratives stakeholders act on."
+  },
+  {
+    "slug": "statistics",
+    "name": "Statistics",
+    "category": "Data & Programming",
+    "proficiency": 80,
+    "years": 3,
+    "tools": ["Hypothesis Testing", "Distributions", "Correlation Analysis"],
+    "projects": ["mlverse"],
+    "certifications": [],
+    "applications": "EDA rigor, model validation, and honest uncertainty communication."
+  },
+  {
+    "slug": "microsoft-fabric",
+    "name": "Microsoft Fabric",
+    "category": "BI & Analytics",
+    "proficiency": 70,
+    "years": 1,
+    "tools": ["Lakehouse", "Dataflows"],
+    "projects": [],
+    "certifications": ["Microsoft Fabric Mini for Data Analysts — Codebasics"],
+    "applications": "Modern unified analytics workloads."
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n Automation",
+    "category": "Tools",
+    "proficiency": 75,
+    "years": 1,
+    "tools": ["AI Agents", "Workflow Automation"],
+    "projects": [],
+    "certifications": [],
+    "applications": "Built an AI agent eliminating manual repetitive workflow steps at Seppam Semantics."
+  }
+]

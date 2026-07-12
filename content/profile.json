@@ -1,0 +1,34 @@
+{
+  "name": "S.V. Thejaswini",
+  "title": "Data Analyst",
+  "tagline": "Turning raw, messy data into decisions that move businesses forward.",
+  "intro": "Data Analyst with a track record of improving data accuracy by 70% and cutting operational costs by 20% through SQL, Power BI, and Python-driven analytics. Builder mindset \u2014 independently shipped Research-X-AI, MLverse, and an n8n automation agent.",
+  "location": "Chennai, Tamil Nadu, India",
+  "email": "svthejaswinivasu@gmail.com",
+  "phone": "+91 98402 91958",
+  "resumeUrl": "/resume.pdf",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/thejaswinisv",
+    "github": "https://github.com/thejaswinisv",
+    "medium": "https://medium.com/@svthejaswinivasu"
+  },
+  "story": {
+    "journey": "My journey began with a B.Sc. (Hons.) in Data Science, driven by one question: how can data help people make better decisions? Since then I've built hands-on experience through internships, professional roles, and continuous learning \u2014 working across Sales, Finance, HR, Forecasting, and Business Intelligence.",
+    "whyData": "Every dataset holds answers \u2014 whether it's explaining a drop in sales, uncovering workforce trends, or finding opportunities hidden in thousands of rows. I don't stop at finding patterns; I ask why they exist and how they can create business value.",
+    "mission": "To make data understandable and actionable for everyone \u2014 from business stakeholders reading a dashboard to students learning their first SQL query.",
+    "goals": "Grow into a senior analytics role where I own end-to-end data products: from pipelines and models to dashboards and the decisions they drive.",
+    "interests": [
+      "Data storytelling on Medium & LinkedIn",
+      "AI automation with n8n",
+      "Mentoring aspiring analysts",
+      "Community building at Chennai Data Circle"
+    ],
+    "values": [
+      "Curiosity before conclusions",
+      "Teach what you learn",
+      "Business impact over vanity metrics",
+      "Ship, then iterate"
+    ]
+  },
+  "photo": "/photo.jpg"
+}

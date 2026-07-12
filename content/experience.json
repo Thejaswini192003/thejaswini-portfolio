@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "windesk-trainer",
+    "role": "Data Analytics Trainer",
+    "company": "Windesk Engineering Solutions",
+    "period": "Sep 2025 – Present",
+    "start": "2025-09",
+    "summary": "Instructor-led training in Excel, Power BI, SQL, Python, and ML across multiple industry cohorts.",
+    "highlights": [
+      "Designed and delivered practical training in Power BI, SQL, Python, Excel, and machine learning",
+      "Created real-world projects and case studies based on real company dashboards (sales forecasting, HR retention, e-commerce)",
+      "Mentored students in dashboard development, SQL querying, and analytical thinking",
+      "Focused on industry-ready, project-based learning over pure theory"
+    ],
+    "tech": ["Power BI", "SQL", "Python", "Excel", "Machine Learning"],
+    "impact": "Equipped multiple cohorts with job-ready analytics skills through project-based learning."
+  },
+  {
+    "slug": "seppam-analyst",
+    "role": "Jr. Data Analyst Trainee",
+    "company": "Seppam Semantics Pvt. Ltd.",
+    "period": "Nov 2024 – Aug 2025",
+    "start": "2024-11",
+    "summary": "Engineered SQL pipelines integrating 5 disparate data sources and automated workflows with an n8n AI agent.",
+    "highlights": [
+      "Engineered complex SQL queries integrating data from 5 sources (SQL, PDF, CSV, Excel, JSON), boosting data accuracy by 70%",
+      "Streamlined ETL and data-cleaning pipelines in Power BI, lifting data quality by 20%",
+      "Built an AI agent on n8n that eliminated manual repetitive workflow steps"
+    ],
+    "tech": ["SQL", "Power BI", "n8n", "ETL"],
+    "impact": "70% improvement in data accuracy; faster stakeholder decision-making."
+  },
+  {
+    "slug": "atliq-intern",
+    "role": "Data Analyst Intern",
+    "company": "AtliQ Hardware",
+    "period": "Mar 2025 – Apr 2025",
+    "start": "2025-03",
+    "summary": "Sales data cleaning, validation, and reporting with Power BI across 5 cities.",
+    "highlights": [
+      "Cleaned, validated, and reported sales data using Power BI and Power Query",
+      "Drove a 15% improvement in reporting accuracy across 5 cities",
+      "Translated stakeholder reporting requirements into DAX measures and visuals"
+    ],
+    "tech": ["Power BI", "Power Query", "DAX", "SQL"],
+    "impact": "15% improvement in reporting accuracy across 5 cities."
+  },
+  {
+    "slug": "unp-intern",
+    "role": "Data Science & ML Intern",
+    "company": "UNP Education",
+    "period": "Jul 2023 – Oct 2023",
+    "start": "2023-07",
+    "summary": "Classification and regression modelling in a 4-member team with rigorous validation.",
+    "highlights": [
+      "Built classification/regression models with supervised ML in Python and Google Colab",
+      "Delivered visualizations and market-analysis recommendations, improving project outcomes by 20%",
+      "Improved team delivery efficiency by ~15% through workflow improvements"
+    ],
+    "tech": ["Python", "Scikit-learn", "Pandas", "Google Colab"],
+    "impact": "20% improvement in project outcomes; 15% delivery efficiency gain."
+  }
+]

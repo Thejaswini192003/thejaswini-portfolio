@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "research-x-ai",
+    "title": "Research-X-AI \u2014 AI Research Copilot",
+    "rating": 4.9,
+    "period": "Jun 2026",
+    "cover": "/projects/research-x-ai.png",
+    "problem": "Research is slow: gathering sources, verifying facts, and connecting ideas takes hours of manual work.",
+    "solution": "An AI-powered research platform combining real-time web search, fact verification, knowledge-graph generation, and LLM analysis in an interactive copilot.",
+    "tech": [
+      "Next.js",
+      "Tailwind CSS",
+      "AI/LLM",
+      "Knowledge Graphs"
+    ],
+    "github": "https://github.com/thejaswinisv",
+    "demo": "",
+    "features": [
+      "Real-time web research",
+      "Fact verification",
+      "Knowledge graph generation",
+      "Interactive copilot UI"
+    ],
+    "impact": "Automates research workflows and accelerates knowledge discovery end-to-end.",
+    "lessons": "Shipping a full AI product solo taught me system design, prompt engineering, and UX for AI tools.",
+    "featured": true,
+    "category": "AI Studio",
+    "roles": [
+      "ai",
+      "ds"
+    ]
+  },
+  {
+    "slug": "mlverse",
+    "title": "MLverse \u2014 Learn Machine Learning Visually",
+    "rating": 4.8,
+    "period": "Jun \u2013 Jul 2026",
+    "cover": "/projects/mlverse.png",
+    "problem": "ML learning resources are scattered across courses, blogs, and cheat sheets with no unified path.",
+    "solution": "A comprehensive ML learning platform consolidating educational resources, interactive quizzes, roadmaps, cheat sheets, and progress tracking into one experience.",
+    "tech": [
+      "Machine Learning",
+      "Web Development",
+      "Interactive Learning"
+    ],
+    "github": "https://github.com/thejaswinisv",
+    "demo": "",
+    "features": [
+      "Interactive quizzes",
+      "Learning roadmaps",
+      "Cheat sheets",
+      "Progress tracking"
+    ],
+    "impact": "A single, visual learning experience for aspiring ML practitioners.",
+    "lessons": "Designing for learners forces clarity \u2014 if a concept can't be visualized simply, it isn't understood deeply.",
+    "featured": true,
+    "category": "ML Hub",
+    "roles": [
+      "ml",
+      "ds",
+      "ai"
+    ]
+  },
+  {
+    "slug": "business-insights-360",
+    "title": "Business Insights 360 \u2014 E-commerce Analytics",
+    "rating": 4.8,
+    "period": "Sep \u2013 Oct 2024",
+    "cover": "/projects/bi360.png",
+    "problem": "Leadership lacked a unified view across finance, sales, marketing, and supply chain data living in Excel/CSV and SQL silos.",
+    "solution": "A Power BI dashboard unifying all sources, optimized with DAX Studio.",
+    "tech": [
+      "Power BI",
+      "SQL",
+      "Excel",
+      "DAX Studio"
+    ],
+    "github": "https://github.com/thejaswinisv",
+    "demo": "",
+    "features": [
+      "Unified multi-source model",
+      "Finance/Sales/Marketing views",
+      "DAX-optimized performance"
+    ],
+    "impact": "5% performance gain and 20% reporting cost reduction.",
+    "lessons": "Model design and DAX optimization matter as much as visuals.",
+    "featured": true,
+    "category": "Power BI House",
+    "roles": [
+      "bi",
+      "da"
+    ]
+  },
+  {
+    "slug": "consumer-goods-adhoc",
+    "title": "Consumer Goods: Ad-Hoc Insights",
+    "rating": 4.7,
+    "period": "Jan \u2013 Feb 2025",
+    "cover": "/projects/consumer-goods.png",
+    "problem": "Management needed fast answers on APAC sales expansion without a standing report.",
+    "solution": "Ad-hoc SQL analysis across 8 APAC countries answering 10 business requests.",
+    "tech": [
+      "MySQL",
+      "Excel"
+    ],
+    "github": "https://github.com/thejaswinisv",
+    "demo": "",
+    "features": [
+      "CTEs & window functions",
+      "Executive-ready summaries"
+    ],
+    "impact": "Uncovered 73% retailer-channel sales share and a 36.33% rise in unique products.",
+    "lessons": "Clear business framing turns SQL output into decisions.",
+    "featured": false,
+    "category": "SQL Caf\u00e9",
+    "roles": [
+      "da",
+      "bi"
+    ]
+  },
+  {
+    "slug": "sales-finance-excel",
+    "title": "Sales & Finance Analysis \u2014 Brick & Mortar",
+    "rating": 4.6,
+    "period": "Aug \u2013 Sep 2024",
+    "cover": "/projects/sales-finance.png",
+    "problem": "A hardware business needed P&L visibility across markets and years.",
+    "solution": "Segmented P&L reports built in advanced Excel with Power Pivot.",
+    "tech": [
+      "Excel",
+      "Power Pivot",
+      "Pivot Tables"
+    ],
+    "github": "https://github.com/thejaswinisv",
+    "demo": "",
+    "features": [
+      "Segmented P&L",
+      "Growth vs target tracking"
+    ],
+    "impact": "Uncovered 304.5% sales growth in 2021 ($598.9M) and an 8.4% shortfall against target ($54.9M).",
+    "lessons": "Excel is still the fastest path to financial insight when modeled well.",
+    "featured": false,
+    "category": "Dashboard Kitchen",
+    "roles": [
+      "da",
+      "bi"
+    ]
+  },
+  {
+    "slug": "todo-chrome-extension",
+    "title": "My To-Do List \u2014 Chrome Extension",
+    "rating": 4.5,
+    "period": "Dec 2025 \u2013 Jan 2026",
+    "cover": "/projects/todo.png",
+    "problem": "Task capture requires opening a new tab or app \u2014 friction kills quick notes.",
+    "solution": "A published Chrome extension for adding, completing, and deleting tasks directly from the browser toolbar.",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Chrome Extension"
+    ],
+    "github": "https://github.com/thejaswinisv",
+    "demo": "https://chromewebstore.google.com",
+    "features": [
+      "One-click access",
+      "Minimal popup UI",
+      "Published on Chrome Web Store"
+    ],
+    "impact": "Shipped end-to-end independently \u2014 from local dev to Web Store review and live publication.",
+    "lessons": "Shipping to a real store teaches polish, review processes, and user empathy.",
+    "featured": false,
+    "category": "Python Lab",
+    "roles": [
+      "ai"
+    ]
+  }
+]
