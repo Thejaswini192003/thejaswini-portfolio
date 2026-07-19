@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { retrieve } from "@/lib/rag";
+import { retrieve, loadChunks } from "@/lib/rag";
 
 export const runtime = "nodejs";
 
@@ -9,8 +9,30 @@ export async function POST(req: Request) {
   const { messages } = (await req.json()) as { messages: Msg[] };
   const question = messages.filter((m) => m.role === "user").at(-1)?.content ?? "";
 
+  // Small talk — don't run retrieval for greetings
+  const trimmed = question.trim().toLowerCase();
+  if (/^(hi+|hey+|hello+|hai|hola|yo|good (morning|afternoon|evening)|greetings)[!,. ]*$/.test(trimmed)) {
+    return NextResponse.json({
+      reply: "Hi! I'm Thejaswini's portfolio assistant. Ask me about her projects, skills, experience, or certifications — or paste a job description and I'll compare it against her profile.",
+    });
+  }
+  if (/^(thanks|thank you|thx|ok|okay|cool|great|nice)[!,. ]*$/.test(trimmed)) {
+    return NextResponse.json({ reply: "You're welcome! Anything else you'd like to know about Thejaswini?" });
+  }
+  // Contact intent — reply with direct contact details
+  if (/(contact|reach|phone|mobile|number|email|e-mail|mail id|linkedin|connect|get in touch|talk to her)/.test(trimmed)) {
+    return NextResponse.json({
+      reply: "You can reach Thejaswini here:\n\nEmail: svthejaswinivasu@gmail.com\nLinkedIn: https://www.linkedin.com/in/thejaswinisv/\n\nShe's quick to respond on both. You can also use the contact form on this site.",
+    });
+  }
+
   // RAG step 1 — retrieve the most relevant knowledge-base chunks for this question
-  const chunks = await retrieve(question, 6);
+  let chunks = await retrieve(question, 6);
+  if (chunks.length === 0) {
+    // generic question ("tell me about her") — fall back to the overview sections
+    const all = await loadChunks();
+    chunks = all.filter((c) => ["About Thejaswini", "Summary", "Why hire her"].includes(c.heading));
+  }
 
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) {

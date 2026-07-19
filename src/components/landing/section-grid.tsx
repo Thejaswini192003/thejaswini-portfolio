@@ -49,12 +49,6 @@ const sections = [
     title: "Analytics Dashboard",
     desc: "An executive dashboard of my career — because I analyze everything, including me.",
   },
-  {
-    href: "/community",
-    icon: Users,
-    title: "Community",
-    desc: "Volunteering, writing, teaching, and 600+ member community contributions.",
-  },
 ];
 
 export function SectionGrid() {

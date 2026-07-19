@@ -9,10 +9,11 @@ const TILE_COLORS: Record<Role, string> = {
   da: "bg-red-500",
   bi: "bg-amber-400",
   ds: "bg-emerald-500",
+  de: "bg-cyan-500",
   ai: "bg-fuchsia-500",
 };
 
-const ORDER: Role[] = ["da", "bi", "ds", "ai"];
+const ORDER: Role[] = ["da", "bi", "ds", "de", "ai"];
 
 function Face() {
   return (

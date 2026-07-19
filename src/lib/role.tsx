@@ -2,12 +2,13 @@
 
 import { createContext, useContext, useEffect, useState } from "react";
 
-export type Role = "da" | "bi" | "ds" | "ai" | "recruiter";
+export type Role = "da" | "bi" | "ds" | "de" | "ai" | "recruiter";
 
 export const ROLES: { id: Role; label: string; emoji: string; blurb: string; focus: string[] }[] = [
   { id: "da", label: "Data Analyst", emoji: "📊", blurb: "SQL, Excel, dashboards, and analytics that answer business questions.", focus: ["SQL", "Excel", "Power BI", "Data Cleaning", "Analytics"] },
   { id: "bi", label: "BI Analyst", emoji: "📈", blurb: "Executive dashboards, DAX, ETL, and KPI reporting at scale.", focus: ["Power BI", "DAX", "ETL", "KPI Reporting", "Microsoft Fabric"] },
   { id: "ds", label: "Data Scientist", emoji: "🤖", blurb: "Python, statistics, machine learning, and predictive analytics.", focus: ["Python", "Machine Learning", "Statistics", "Model Evaluation"] },
+  { id: "de", label: "Data Engineer", emoji: "🛠", blurb: "ETL pipelines, data integration, and analytics-ready data models.", focus: ["SQL", "ETL", "Power Query", "Data Integration"] },
   { id: "ai", label: "AI Engineer", emoji: "🧠", blurb: "AI agents, RAG, LLM apps, and workflow automation.", focus: ["AI Agents", "RAG", "LLMs", "n8n Automation"] },
   { id: "recruiter", label: "Recruiter", emoji: "💼", blurb: "A fast 3-minute overview: resume, skills, experience, and contact.", focus: ["Resume", "Experience", "Certifications", "Contact"] },
 ];

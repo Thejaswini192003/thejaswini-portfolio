@@ -6,7 +6,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thejaswinisv.verce
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "", "/browse", "/player", "/projects", "/skills",
-    "/analyzer", "/dashboard", "/about", "/community", "/contact",
+    "/dashboard", "/about", "/contact",
   ].map((path) => ({
     url: `${BASE_URL}${path}`,
     lastModified: new Date(),

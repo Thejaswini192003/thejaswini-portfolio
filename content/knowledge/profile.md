@@ -1,5 +1,8 @@
 # S.V. Thejaswini — Knowledge Base
 
+## About Thejaswini
+S.V. Thejaswini (Thejaswini S.V.) is a Data Analyst from Chennai, India, specializing in Power BI, SQL, Python, and AI-driven analytics.
+
 ## Summary
 Data Analyst with a track record of improving data accuracy by 70% and cutting operational costs by 20% through SQL, Power BI, and Python-driven analytics. Trained multiple industry cohorts on end-to-end analytics workflows and shipped 5+ dashboards and ML projects. Independently built Research-X-AI (AI research platform) and an n8n automation agent. Based in Chennai, India. Email: svthejaswinivasu@gmail.com.
 
@@ -36,6 +39,5 @@ Data Analyst with a track record of improving data accuracy by 70% and cutting o
 - B.Sc. (Hons.) Data Science — Bhavan's Vivekananda College, CGPA 8.95 (85.02%), Apr 2024.
 - Volunteer, Chennai Data Circle — 600+ member AI & Data Analytics community (Jan 2025 – Present).
 
-## What makes her different?
-
-She combines technical analytics skills with AI product development and strong communication skills. Along with building data solutions, she has trained multiple industry batches and independently developed AI applications.
+## Why hire her
+Combines analyst rigor (SQL, Power BI, statistics) with builder instincts (shipped AI products solo), plus proven communication skills from training entire cohorts — rare at this experience level.

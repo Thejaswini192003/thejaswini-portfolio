@@ -30,13 +30,12 @@ export function Marketplace() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
       <motion.section initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="rounded-3xl border border-border bg-muted/30 p-8">
-        <p className="text-sm font-medium text-primary">Available for immediate joining</p>
+        <p className="text-sm font-medium text-primary">Open to opportunities</p>
         <h1 className="mt-2 font-display text-4xl font-bold tracking-tight">Hire {profile.name.split(" ").pop()}</h1>
         <p className="mt-3 max-w-2xl text-muted-foreground">{profile.intro}</p>
         <div className="mt-4 flex flex-wrap gap-4 text-sm text-muted-foreground">
           <span className="inline-flex items-center gap-1.5"><MapPin className="h-4 w-4" aria-hidden /> {profile.location}</span>
           <span className="inline-flex items-center gap-1.5"><Briefcase className="h-4 w-4" aria-hidden /> Data Analyst · BI · AI</span>
-          <span className="inline-flex items-center gap-1.5"><CalendarClock className="h-4 w-4" aria-hidden /> Notice period: immediate</span>
         </div>
         <div className="mt-6 flex flex-wrap gap-3">
           <Button asChild><a href={`mailto:${profile.email}?subject=Interview%20invitation`}>Hire Me</a></Button>

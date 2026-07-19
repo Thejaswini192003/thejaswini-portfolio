@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import {
   Award,
@@ -25,7 +25,6 @@ const playlists = [
   { name: "Skills", icon: GraduationCap, href: "/skills", count: content.skills.length },
   { name: "Experience", icon: Briefcase, href: "/browse", count: content.experience.length },
   { name: "Certifications", icon: Award, href: "/browse", count: content.certifications.length },
-  { name: "Community", icon: Users, href: "/community", count: content.community.length },
   { name: "Learning Journey", icon: BookOpen, href: "/dashboard", count: 12 },
 ];
 
@@ -33,7 +32,6 @@ const recentlyPlayed = [
   { label: "Latest Project", title: "MLverse — Learn ML Visually", href: "/projects/mlverse" },
   { label: "Latest Build", title: "Research-X-AI Copilot", href: "/projects/research-x-ai" },
   { label: "Latest Certification", title: "Microsoft Fabric Mini", href: "/browse" },
-  { label: "Latest Writing", title: "Data case studies on Medium", href: "/community" },
   { label: "Latest Role", title: "Data Analytics Trainer @ Windesk", href: "/browse/experience/windesk-trainer" },
 ];
 
@@ -61,19 +59,42 @@ function Waveform({ playing }: { playing: boolean }) {
   );
 }
 
+const AUDIO_SRC = "/audio/career.m4a";
+
+function fmt(t: number) {
+  if (!Number.isFinite(t)) return "0:00";
+  const m = Math.floor(t / 60);
+  const s = Math.floor(t % 60);
+  return `${m}:${s.toString().padStart(2, "0")}`;
+}
+
 export function CareerPlayer() {
-  const [playing, setPlaying] = useState(true);
+  const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [time, setTime] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const [audioOk, setAudioOk] = useState(true);
+  const audioRef = useRef<HTMLAudioElement>(null);
   const { profile, skills } = content;
 
-  useEffect(() => {
-    if (!playing) return;
-    const id = setInterval(
-      () => setProgress((p) => (p >= 100 ? 0 : p + 0.5)),
-      150,
-    );
-    return () => clearInterval(id);
-  }, [playing]);
+  const toggle = () => {
+    const a = audioRef.current;
+    if (!a || !audioOk) return;
+    if (a.paused) a.play().catch(() => setAudioOk(false));
+    else a.pause();
+  };
+
+  const seekBy = (delta: number) => {
+    const a = audioRef.current;
+    if (a) a.currentTime = Math.max(0, Math.min(a.duration || 0, a.currentTime + delta));
+  };
+
+  const seekTo = (e: React.MouseEvent<HTMLDivElement>) => {
+    const a = audioRef.current;
+    if (!a || !a.duration) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    a.currentTime = ((e.clientX - rect.left) / rect.width) * a.duration;
+  };
 
   const topTracks = [...skills].sort((a, b) => b.proficiency - a.proficiency);
 
@@ -85,6 +106,21 @@ export function CareerPlayer() {
           aria-label="Now playing"
           className="rounded-3xl border border-border bg-gradient-to-br from-primary/10 via-card to-card p-8"
         >
+          <audio
+            ref={audioRef}
+            src={AUDIO_SRC}
+            preload="metadata"
+            onPlay={() => setPlaying(true)}
+            onPause={() => setPlaying(false)}
+            onEnded={() => setPlaying(false)}
+            onLoadedMetadata={(e) => setDuration(e.currentTarget.duration)}
+            onError={() => setAudioOk(false)}
+            onTimeUpdate={(e) => {
+              const a = e.currentTarget;
+              setTime(a.currentTime);
+              setProgress(a.duration ? (a.currentTime / a.duration) * 100 : 0);
+            }}
+          />
           <p className="text-xs tracking-widest text-primary">NOW PLAYING</p>
           <div className="mt-4 flex flex-col gap-8 md:flex-row md:items-center">
             <Avatar className="h-32 w-32 shrink-0 rounded-2xl text-4xl shadow-xl shadow-primary/25" />
@@ -101,7 +137,8 @@ export function CareerPlayer() {
           {/* Progress + controls */}
           <div className="mt-8">
             <div
-              className="h-1.5 w-full overflow-hidden rounded-full bg-muted"
+              onClick={seekTo}
+              className="h-1.5 w-full cursor-pointer overflow-hidden rounded-full bg-muted"
               role="progressbar"
               aria-valuenow={Math.round(progress)}
               aria-valuemin={0}
@@ -114,21 +151,21 @@ export function CareerPlayer() {
               />
             </div>
             <div className="mt-1 flex justify-between text-xs text-muted-foreground">
-              <span>2021 · First dataset</span>
-              <span>2026 · Still curious</span>
+              <span>{audioOk ? `${fmt(time)} · The $54M Data Analyst` : "2021 · First dataset"}</span>
+              <span>{audioOk ? fmt(duration) : "2026 · Still curious"}</span>
             </div>
             <div className="mt-4 flex items-center justify-center gap-4">
-              <button className="rounded-full p-2 hover:bg-muted" aria-label="Previous">
+              <button onClick={() => seekBy(-10)} className="rounded-full p-2 hover:bg-muted" aria-label="Back 10 seconds">
                 <SkipBack className="h-5 w-5" />
               </button>
               <button
-                onClick={() => setPlaying(!playing)}
+                onClick={toggle}
                 className="rounded-full bg-primary p-4 text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:scale-105"
                 aria-label={playing ? "Pause" : "Play"}
               >
                 {playing ? <Pause className="h-6 w-6" /> : <Play className="h-6 w-6" />}
               </button>
-              <button className="rounded-full p-2 hover:bg-muted" aria-label="Next">
+              <button onClick={() => seekBy(10)} className="rounded-full p-2 hover:bg-muted" aria-label="Forward 10 seconds">
                 <SkipForward className="h-5 w-5" />
               </button>
             </div>

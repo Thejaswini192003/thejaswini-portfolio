@@ -18,7 +18,6 @@ const links = [
   { href: "/skills", label: "Skills" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/about", label: "About" },
-  { href: "/community", label: "Community" },
   { href: "/contact", label: "Contact" },
 ];
 
