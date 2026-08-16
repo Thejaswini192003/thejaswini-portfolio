@@ -23,7 +23,7 @@ export function ContactSection() {
   const links = [
     { icon: Mail, label: "Email", href: `mailto:${profile.email}`, text: profile.email },
     { icon: Linkedin, label: "LinkedIn", href: profile.social.linkedin, text: "in/thejaswinisv" },
-    { icon: Github, label: "GitHub", href: profile.social.github, text: "github.com/thejaswinisv" },
+    { icon: Github, label: "GitHub", href: profile.social.github, text: "github.com/Thejaswini192003" },
     { icon: PenLine, label: "Medium", href: profile.social.medium, text: "Data stories & case studies" },
   ];
 

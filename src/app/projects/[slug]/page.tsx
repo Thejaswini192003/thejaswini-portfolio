@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   ExternalLink,
   Github,
+  Linkedin,
   Lightbulb,
   Star,
   Target,
@@ -15,6 +16,7 @@ import {
 import { content, getProject } from "@/lib/content";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ProjectShot } from "@/components/projects/project-shot";
 
 export function generateStaticParams() {
   return content.projects.map((p) => ({ slug: p.slug }));
@@ -47,7 +49,7 @@ export default async function ProjectDetailPage({
         href="/projects"
         className="mb-8 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
       >
-        <ArrowLeft className="h-4 w-4" /> Back to store
+        <ArrowLeft className="h-4 w-4" /> Back to projects
       </Link>
 
       <div className="flex items-center gap-3">
@@ -85,7 +87,19 @@ export default async function ProjectDetailPage({
             <ExternalLink className="h-4 w-4" /> Live demo
           </a>
         )}
+        {(p as { linkedin?: string }).linkedin && (
+          <a
+            href={(p as { linkedin?: string }).linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm hover:bg-muted"
+          >
+            <Linkedin className="h-4 w-4" /> LinkedIn post
+          </a>
+        )}
       </div>
+
+      <ProjectShot src={(p as { image?: string }).image} title={p.title} />
 
       <div className="mt-10 grid gap-6 md:grid-cols-2">
         <Card>

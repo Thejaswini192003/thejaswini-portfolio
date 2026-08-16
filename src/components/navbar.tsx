@@ -9,14 +9,8 @@ import { ThemeToggle } from "@/components/theme-toggle";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/browse", label: "Browse" },
-  { href: "/menu", label: "Menu" },
-  { href: "/hire", label: "Hire Me" },
-  { href: "/assistant", label: "Assistant" },
-  { href: "/player", label: "Player" },
   { href: "/projects", label: "Projects" },
   { href: "/skills", label: "Skills" },
-  { href: "/dashboard", label: "Dashboard" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

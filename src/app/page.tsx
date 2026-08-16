@@ -1,18 +1,11 @@
 import type { Metadata } from "next";
-import { Perspective } from "@/components/landing/perspective";
 import { Hero } from "@/components/landing/hero";
-import { SectionGrid } from "@/components/landing/section-grid";
 
-export const metadata: Metadata = { title: "Home" };
+export const metadata: Metadata = {
+  title: "Home",
+  description: "S.V. Thejaswini — Data Analyst specializing in Power BI, SQL, and Python analytics.",
+};
 
 export default function HomePage() {
-  return (
-    <>
-      <Perspective />
-      <div id="home-content">
-        <Hero />
-        <SectionGrid />
-      </div>
-    </>
-  );
+  return <Hero />;
 }
